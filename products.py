@@ -1,0 +1,1 @@
+print("this products.py is created in release")
